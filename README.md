@@ -8,11 +8,12 @@ AWS for [gesta](https://gesta-rs.github.io/gesta/)'s infrastructure as code:
 
 ```toml
 [dependencies]
-gesta-iac-aws = "0.1"
+gesta-iac-aws = "0.2"
 ```
 
 | `gesta-iac-aws` | `gesta-iac` |
 |---|---|
+| 0.2 | 0.4 |
 | 0.1 | 0.3 |
 
 It does not use AWS's SDK. It sends three kinds of request, and signs them itself.
